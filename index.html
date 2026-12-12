@@ -849,7 +849,7 @@ let audioAuto=true;
 const autoEnable=()=>{if(!audioAuto||effectsOn||document.hidden)return;audioAuto=false;effects.click()};
 document.addEventListener('pointerdown',autoEnable,{capture:true,once:false});
 document.addEventListener('keydown',autoEnable,{capture:true,once:false});
-setTour(false);const initialStill=still;still=true;show(0);setMotion(initialStill);
+setTour(true);const initialStill=still;still=true;show(0);setMotion(initialStill);
 </script>
 </body>
 </html>
